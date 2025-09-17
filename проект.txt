@@ -1,0 +1,26 @@
+proavto_site/
+│
+├── app.py                 # Главный файл Flask приложения
+├── config.py              # Конфигурация приложения (опционально)
+├── requirements.txt       # Зависимости проекта
+│
+├── static/                # Статические файлы
+│   ├── css/
+│   │   └── style.css      # Основные стили сайта
+│   ├── js/
+│   │   └── script.js      # JavaScript файл (если нужен)
+│   └── images/            # Папка для изображений
+│       ├── logo.png       # Логотип компании
+│       ├── hero-bg.jpg    # Фон главного экрана
+│       └── icons/         # Иконки
+│
+└── templates/             # HTML шаблоны
+    ├── base.html          # Базовый шаблон
+    ├── index.html         # Главная страница
+    ├── podbor.html        # Подбор под ключ
+    ├── expert.html        # Эксперт
+    ├── prices.html        # Цены
+    ├── vykup.html         # Срочный выкуп авто
+    ├── diagnostika.html   # Выездная диагностика
+    ├── naden.html         # Эксперт на день
+    └── contacts.html      # Контакты

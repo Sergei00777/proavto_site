@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-content">
+        <h1>Профессиональный подбор автомобилей под ключ</h1>
+        <p>Найдем идеальный автомобиль для вас с гарантией качества и полным юридическим сопровождением</p>
+        <a href="{{ url_for('podbor') }}" class="cta-button">
+            Начать подбор
+            <span>→</span>
+        </a>
+    </div>
+</section>
+
+<section class="services">
+    <h2 class="section-title">Наши услуги</h2>
+    <div class="services-grid">
+        <div class="service-card">
+            <div class="service-icon">🚗</div>
+            <h3>Подбор под ключ</h3>
+            <p>Полный цикл услуг по поиску и покупке автомобиля вашей мечты</p>
+            <span class="car-badge">Популярно</span>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">💰</div>
+            <h3>Срочный выкуп авто</h3>
+            <p>Быстрая и выгодная продажа вашего автомобиля в течение 24 часов</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🔍</div>
+            <h3>Выездная диагностика</h3>
+            <p>Профессиональная проверка автомобиля перед покупкой с выездом к продавцу</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">👨‍💼</div>
+            <h3>Эксперт на день</h3>
+            <p>Персональный консультант для сопровождения при покупке автомобиля</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">📊</div>
+            <h3>Экспертная оценка</h3>
+            <p>Точная оценка стоимости автомобиля с учетом всех параметров</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">⚖️</div>
+            <h3>Юридическое сопровождение</h3>
+            <p>Полное оформление документов и проверка юридической чистоты</p>
+        </div>
+    </div>
+</section>
+
+<section class="features">
+    <h2 class="section-title">Почему выбирают нас</h2>
+    <div class="features-grid">
+        <div class="feature-item">
+            <div class="feature-icon">⏱️</div>
+            <h3>Быстро</h3>
+            <p>Подбор автомобиля от 1 дня с полным сопровождением</p>
+        </div>
+
+        <div class="feature-item">
+            <div class="feature-icon">🛡️</div>
+            <h3>Надежно</h3>
+            <p>Гарантия юридической чистоты и технической исправности</p>
+        </div>
+
+        <div class="feature-item">
+            <div class="feature-icon">💎</div>
+            <h3>Качество</h3>
+            <p>Только проверенные автомобили от надежных продавцов</p>
+        </div>
+
+        <div class="feature-item">
+            <div class="feature-icon">📞</div>
+            <h3>Поддержка 24/7</h3>
+            <p>Круглосуточная консультация и поддержка клиентов</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProAvto - {{ title if title else "Профессиональный подбор автомобилей" }}</title>
+    <meta name="description" content="Профессиональный подбор автомобилей под ключ. Срочный выкуп, диагностика, юридическое сопровождение.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header>
+        <nav class="main-nav">
+            <div class="logo">
+                <a href="{{ url_for('index') }}">ProAvto</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="{{ url_for('index') }}">Главная</a></li>
+                <li><a href="{{ url_for('podbor') }}">Подбор под ключ</a></li>
+                <li><a href="{{ url_for('expert') }}">Эксперт</a></li>
+                <li><a href="{{ url_for('prices') }}">Цены</a></li>
+                <li><a href="{{ url_for('vykup') }}">Срочный выкуп авто</a></li>
+                <li><a href="{{ url_for('diagnostika') }}">Выездная диагностика</a></li>
+                <li><a href="{{ url_for('naden') }}">Эксперт на день</a></li>
+                <li><a href="{{ url_for('contacts') }}">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 ProAvto. Все права защищены.</p>
+            <p>Профессиональный подбор автомобилей</p>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
